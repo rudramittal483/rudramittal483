@@ -53,7 +53,7 @@
 
 ## Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/rudramittal) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rudralinkedin67@gmail.com) 
-[![Resume.pdf](https://img.shields.io/badge/Resume-green)](https://github.com/user-attachments/files/35929698/Rudra.Mittal.-.1-Page.Resume.pdf)
+[![Resume.pdf](https://img.shields.io/badge/Resume-green)](https://github.com/user-attachments/files/35929977/Rudra_Mittal_-_1-Page_Resume_Updated.pdf)
 
 
 
